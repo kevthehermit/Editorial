@@ -12,7 +12,7 @@
 
 	body, input, select, textarea {
 		color: functions.palette(fg);
-		font-family: functions.font(family);
+		font-family: var(--font-body);
 		font-size: 13pt;
 		font-weight: functions.font(weight);
 		line-height: 1.65;
@@ -64,7 +64,7 @@
 
 	h1, h2, h3, h4, h5, h6 {
 		color: functions.palette(fg-bold);
-		font-family: functions.font(family-heading);
+		font-family: var(--font-heading);
 		font-weight: functions.font(weight-heading);
 		line-height: 1.5;
 		margin: 0 0 (functions.size(element-margin) * 0.5) 0;

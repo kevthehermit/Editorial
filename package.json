@@ -2,10 +2,9 @@
     "name": "editorial",
     "description": "This is Editorial, a news-oriented theme for Ghost.",
     "demo": "https://editorial.ghost.io",
-    "version": "2.0.0",
+    "version": "3.0.0",
     "engines": {
-        "ghost": ">=4.0.0",
-        "ghost-api": "v4"
+        "ghost": ">=6.38.0"
     },
     "license": "MIT",
     "screenshots": {
@@ -63,6 +62,7 @@
     },
     "config": {
         "posts_per_page": 6,
+        "card_assets": true,
         "custom": {
             "title_font": {
                 "type": "select",

@@ -12,6 +12,11 @@
 
     :root {
         --color-primary: var(--ghost-accent-color, #f56a6a);
+
+        // Ghost's custom font picker injects --gh-font-heading / --gh-font-body
+        // when a font is selected in the editor; fall back to the theme defaults.
+        --font-heading: var(--gh-font-heading, #{functions.font(family-heading)});
+        --font-body: var(--gh-font-body, #{functions.font(family)});
     }
 
 	// MSIE: Required for IEMobile.

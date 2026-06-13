@@ -14,21 +14,42 @@ into the {body} of the default.hbs template --}}
     {{/if}}
     <div class="author-meta">
         {{#if location}}
-        <div class="author-location icon fa-map-pin">{{location}} <span class="bull">&bull;</span></div>
+        <div class="author-location icon fa-solid fa-map-pin">{{location}} <span class="bull">&bull;</span></div>
         {{/if}}
         <div class="author-stats">
             {{plural ../pagination.total empty='No posts' singular='% post' plural='% posts'}} <span class="bull">&bull;</span>
         </div>
         {{#if website}}
-        <a href="{{website}}" class="icon fa-globe" title="Website"><span class="label">Website</span></a>
+        <a href="{{website}}" class="icon fa-solid fa-globe" title="Website"><span class="label">Website</span></a>
         {{/if}}
         {{#if twitter}}
-        <a href="{{twitter_url}}" class="icon fa-twitter" title="Twitter"><span class="label">Twitter</span></a>
+        <a href="{{social_url type="twitter"}}" class="icon fa-brands fa-x-twitter" title="X"><span class="label">X</span></a>
         {{/if}}
         {{#if facebook}}
-        <a href="{{facebook_url}}" class="icon fa-facebook" title="Facebook"><span class="label">Facebook</span></a>
+        <a href="{{social_url type="facebook"}}" class="icon fa-brands fa-facebook" title="Facebook"><span class="label">Facebook</span></a>
         {{/if}}
-        <a href="https://feedly.com/i/subscription/feed/{{url absolute="true"}}rss/" class="icon fa-rss" target="_blank" rel="noopener"><span class="label" title="RSS">RSS</span></a>
+        {{#if linkedin}}
+        <a href="{{social_url type="linkedin"}}" class="icon fa-brands fa-linkedin" title="LinkedIn"><span class="label">LinkedIn</span></a>
+        {{/if}}
+        {{#if bluesky}}
+        <a href="{{social_url type="bluesky"}}" class="icon fa-brands fa-bluesky" title="Bluesky"><span class="label">Bluesky</span></a>
+        {{/if}}
+        {{#if threads}}
+        <a href="{{social_url type="threads"}}" class="icon fa-brands fa-threads" title="Threads"><span class="label">Threads</span></a>
+        {{/if}}
+        {{#if mastodon}}
+        <a href="{{social_url type="mastodon"}}" class="icon fa-brands fa-mastodon" title="Mastodon"><span class="label">Mastodon</span></a>
+        {{/if}}
+        {{#if tiktok}}
+        <a href="{{social_url type="tiktok"}}" class="icon fa-brands fa-tiktok" title="TikTok"><span class="label">TikTok</span></a>
+        {{/if}}
+        {{#if youtube}}
+        <a href="{{social_url type="youtube"}}" class="icon fa-brands fa-youtube" title="YouTube"><span class="label">YouTube</span></a>
+        {{/if}}
+        {{#if instagram}}
+        <a href="{{social_url type="instagram"}}" class="icon fa-brands fa-instagram" title="Instagram"><span class="label">Instagram</span></a>
+        {{/if}}
+        <a href="https://feedly.com/i/subscription/feed/{{url absolute="true"}}rss/" class="icon fa-solid fa-rss" title="RSS" target="_blank" rel="noopener"><span class="label">RSS</span></a>
     </div>
 </header>
 {{/author}}

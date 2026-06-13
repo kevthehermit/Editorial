@@ -1,0 +1,11 @@
+{{!-- Site social links.
+The {{social_accounts}} block helper (Ghost 6.38+) iterates over every social
+account configured under Settings → Social accounts, exposing each platform's
+{{type}}, {{name}} and {{href}}. We map the type to a Font Awesome 6 brand icon
+(the only special case is twitter/x, whose icon class is fa-x-twitter). --}}
+<ul class="icons">
+    {{#social_accounts @site}}
+    <li><a href="{{href}}" class="icon fa-brands fa-{{#match type "=" "twitter"}}x-twitter{{else}}{{#match type "=" "x"}}x-twitter{{else}}{{type}}{{/match}}{{/match}}" title="{{name}}" target="_blank" rel="noopener"><span class="label">{{name}}</span></a></li>
+    {{/social_accounts}}
+    <li><a href="https://feedly.com/i/subscription/feed/{{@site.url}}/rss/" class="icon fa-solid fa-rss" title="RSS" target="_blank" rel="noopener"><span class="label">RSS</span></a></li>
+</ul>

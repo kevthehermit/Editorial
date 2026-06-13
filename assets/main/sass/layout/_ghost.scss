@@ -211,6 +211,18 @@
     flex-direction: column;
     align-items: center;
     min-width: 100%;
+
+    // Video embeds (YouTube/Vimeo) come back from oEmbed at a fixed pixel size,
+    // which renders as a tiny box in the content column. Make them fill the
+    // column width at a 16:9 ratio instead. Non-video embeds (X, Instagram,
+    // etc.) keep their own provider sizing.
+    iframe[src*="youtube.com"],
+    iframe[src*="youtube-nocookie.com"],
+    iframe[src*="vimeo.com"] {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
 }
 
 .kg-image {

@@ -25,16 +25,7 @@ You'll notice that we *don't* use any JavsScript, or ghost_head / ghost_foot in 
                     {{else}}
                     <a href="{{@site.url}}" class="logo">{{@site.title}}</a>
                     {{/if}}
-                    <ul class="icons">
-                        {{#if @site.twitter}}
-                        <li><a href="{{twitter_url @site.facebook}}" class="icon fa-twitter" title="Twitter"><span class="label">Twitter</span></a></li>
-                        {{/if}}
-                        {{#if @site.facebook}}
-                        <li><a href="{{facebook_url @site.facebook}}" class="icon fa-facebook" title="Facebook"><span class="label">Facebook</span></a></li>
-                        {{/if}}
-                        <li><a href="https://feedly.com/i/subscription/feed/{{@site.url}}/rss/" class="icon fa-rss" target="_blank" rel="noopener"><span
-                                    class="label" title="RSS">RSS</span></a></li>
-                    </ul>
+                    {{> social-links}}
                 </header>
 
                 <section class="error-wrapper">

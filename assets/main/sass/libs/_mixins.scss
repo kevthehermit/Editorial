@@ -3,7 +3,11 @@
 @use "functions";
 @use "vendor";
 
-/// Makes an element's :before pseudoelement a FontAwesome icon.
+/// Styles an element's :before (or :after) pseudo-element as a Font Awesome 6
+/// icon. Defaults to the solid style ("Font Awesome 6 Free", weight 900), which
+/// covers the theme's CSS-driven UI glyphs (search, menu chevron, sidebar
+/// toggle, form checkbox). Brand glyphs override this via .fa-brands — see
+/// _icon.scss.
 /// @param {string} $content Optional content value to use.
 /// @param {string} $where Optional pseudoelement to target (before or after).
 @mixin icon($content: false, $where: before) {
@@ -18,9 +22,9 @@
 
 		-moz-osx-font-smoothing: grayscale;
 		-webkit-font-smoothing: antialiased;
-		font-family: FontAwesome;
+		font-family: 'Font Awesome 6 Free';
 		font-style: normal;
-		font-weight: normal;
+		font-weight: 900;
 		text-transform: none !important;
 
 	}

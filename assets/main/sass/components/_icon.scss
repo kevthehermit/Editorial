@@ -16,4 +16,21 @@
 		> .label {
 			display: none;
 		}
+
+		// Font Awesome 6 puts the icon font on the element itself. Re-scope it
+		// to the :before pseudo-element so .icon elements that also hold text
+		// (e.g. the author location) keep rendering that text in the page font.
+		&.fa-brands,
+		&.fa-solid,
+		&.fa-regular {
+			font-family: inherit;
+			font-weight: inherit;
+		}
+
+		// The mixin defaults :before to the solid family; brand glyphs need
+		// the Brands family instead.
+		&.fa-brands:before {
+			font-family: 'Font Awesome 6 Brands';
+			font-weight: 400;
+		}
 	}
